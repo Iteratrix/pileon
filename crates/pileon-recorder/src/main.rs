@@ -93,7 +93,7 @@ fn run_live(common: &Common) -> anyhow::Result<()> {
         min_free_gib,
         likes,
     } = common;
-    if rustls::crypto::ring::default_provider()
+    if rustls::crypto::aws_lc_rs::default_provider()
         .install_default()
         .is_err()
     {
