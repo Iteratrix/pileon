@@ -126,7 +126,7 @@ impl PartitionedWriter {
     fn create(&self, table: Table, hour: i64, seq: u64) -> io::Result<OpenPartition> {
         let start = Timestamp::from_microsecond(hour * HOUR_US)
             .map_err(io::Error::other)?
-            .to_zoned(TimeZone::UTC);
+            .to_zoned_datetime(TimeZone::UTC);
         let dir = self
             .root
             .join(table.name())
