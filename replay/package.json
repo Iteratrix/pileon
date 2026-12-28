@@ -5,6 +5,6 @@
   "description": "Streams the Jetstream v2 archive to pileon-recorder ingest as JSON lines",
   "engines": { "node": ">=22.15" },
   "dependencies": {
-    "@bsky/jetstream": "1.0.0"
+    "@bsky/jetstream": "2.0.0"
   }
 }
